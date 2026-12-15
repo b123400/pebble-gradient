@@ -1,0 +1,50 @@
+{
+  "name": "Gradient",
+  "author": "b123400",
+  "version": "1.0.0",
+  "keywords": [
+    "pebble-app",
+    "pebble-watchface"
+  ],
+  "private": true,
+  "pebble": {
+    "displayName": "Gradient",
+    "uuid": "0f476962-d676-434c-a8a0-be0ea7f7c576",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "aplite",
+      "basalt",
+      "chalk",
+      "diorite",
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": true
+    },
+    "messageKeys": [
+      "StartColor",
+      "EndColor",
+      "Border",
+      "BorderWidth"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "bitmap",
+          "name": "MENU_ICON",
+          "file": "images/menu_icon.png",
+          "menuIcon": true
+        }
+      ]
+    },
+    "capabilities": [
+      "configurable"
+    ]
+  },
+  "dependencies": {
+    "@rebble/clay": "^1.1.0"
+  }
+}
